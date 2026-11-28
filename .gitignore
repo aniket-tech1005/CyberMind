@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+chroma_data/
+node_modules/
+frontend/dist/
+.pytest_cache/
+venv/
+dist/

@@ -1,0 +1,26 @@
+timestamp,event_type,source_ip,dest_ip,dest_port,username,status,geo_location,bytes_sent,notes
+2026-11-28T09:05:10Z,ssh_login,10.0.1.15,10.0.0.10,22,jdoe,success,US,512,DEMO DATA - normal morning login
+2026-11-28T09:18:42Z,web_auth,10.0.1.22,10.0.0.20,443,mchen,success,US,1024,DEMO DATA - normal portal access
+2026-11-28T10:02:11Z,vpn_login,10.0.1.30,10.0.0.5,443,akhan,success,UK,768,DEMO DATA - normal VPN session
+2026-11-28T11:15:00Z,ssh_login,10.0.1.15,10.0.0.10,22,jdoe,success,US,640,DEMO DATA - normal maintenance
+2026-11-28T02:14:01Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 1
+2026-11-28T02:14:09Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 2
+2026-11-28T02:14:17Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 3
+2026-11-28T02:14:25Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 4
+2026-11-28T02:14:33Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 5
+2026-11-28T02:14:41Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 6
+2026-11-28T02:14:49Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 7
+2026-11-28T02:14:57Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 8
+2026-11-28T02:15:05Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 9
+2026-11-28T02:15:14Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,failed,RU,128,DEMO DATA - brute force attempt 10
+2026-11-28T02:15:30Z,ssh_login,203.0.113.45,10.0.0.10,22,admin_svc,success,RU,4096,DEMO DATA - post-brute-force login success
+2026-11-28T03:10:00Z,web_auth,198.51.100.12,10.0.0.20,443,elena_r,success,US,900,DEMO DATA - impossible travel leg 1
+2026-11-28T03:22:00Z,web_auth,198.51.100.99,10.0.0.20,443,elena_r,success,JP,950,DEMO DATA - impossible travel leg 2
+2026-11-28T04:01:02Z,port_probe,198.51.100.77,10.0.0.10,22,scanner,failed,DE,64,DEMO DATA - port scan probe 22
+2026-11-28T04:01:05Z,port_probe,198.51.100.77,10.0.0.10,23,scanner,failed,DE,64,DEMO DATA - port scan probe 23
+2026-11-28T04:01:08Z,port_probe,198.51.100.77,10.0.0.10,80,scanner,failed,DE,64,DEMO DATA - port scan probe 80
+2026-11-28T04:01:11Z,port_probe,198.51.100.77,10.0.0.10,443,scanner,failed,DE,64,DEMO DATA - port scan probe 443
+2026-11-28T04:01:14Z,port_probe,198.51.100.77,10.0.0.10,445,scanner,failed,DE,64,DEMO DATA - port scan probe 445
+2026-11-28T04:01:17Z,port_probe,198.51.100.77,10.0.0.10,3389,scanner,failed,DE,64,DEMO DATA - port scan probe 3389
+2026-11-28T14:10:00Z,web_auth,10.0.1.22,10.0.0.20,443,mchen,success,US,1100,DEMO DATA - normal afternoon login
+2026-11-28T15:45:12Z,ssh_login,10.0.1.30,10.0.0.10,22,akhan,success,UK,820,DEMO DATA - normal afternoon ssh
